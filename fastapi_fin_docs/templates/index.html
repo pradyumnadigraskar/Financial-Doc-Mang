@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Document Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Financial Document Manager</h1>
+        
+        <div id="auth-section">
+            <h3>Login or Register</h3>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <select id="role" style="padding: 10px; margin: 5px 0; width: calc(100% - 22px);">
+                <option value="Admin">Admin</option>
+                <option value="Financial Analyst">Financial Analyst</option>
+                <option value="Auditor">Auditor</option>
+                <option value="Client">Client</option>
+            </select>
+            <br><br>
+            <button onclick="login()">Login</button>
+            <button onclick="register()" style="background: #27ae60;">Register Account</button>
+        </div>
+        
+        <div id="app-section" style="display:none;">
+            
+            <div style="background: #e1f5fe; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                <h3>1. Upload Financial Document</h3>
+                <input type="text" id="doc-title" placeholder="Document Title (e.g., Q3 Earnings)">
+                <input type="text" id="doc-company" placeholder="Company Name (e.g., Apple)">
+                <select id="doc-type" style="padding: 10px; margin: 5px 0; width: 100%;">
+                    <option value="report">Financial Report</option>
+                    <option value="invoice">Invoice</option>
+                    <option value="contract">Contract</option>
+                </select>
+                <input type="file" id="doc-file" accept=".pdf" style="margin: 10px 0;">
+                <button onclick="uploadDocument()" style="background: #2980b9;">Upload & Index AI</button>
+                <p id="upload-status" style="font-weight: bold; color: #d35400;"></p>
+            </div>
+
+            <hr>
+
+            <h3>2. Semantic Search</h3>
+            <input type="text" id="search-query" placeholder="e.g., risk related to high debt ratio">
+            <button onclick="searchDocs()">Search Insights</button>
+            <div id="results"></div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

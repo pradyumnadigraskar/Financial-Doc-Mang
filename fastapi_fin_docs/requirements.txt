@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+qdrant-client
+langchain
+langchain-google-genai
+langchain-community
+pypdf
+jinja2
+pydantic-settings
